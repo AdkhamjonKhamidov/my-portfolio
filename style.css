@@ -1,0 +1,34 @@
+#adkhamjon-image {
+    border-radius: 50%;
+}
+h1 {
+    font-family: "Libre Baskerville", serif;
+}
+p,h2,h3 {
+    font-family: "IBM Plex Serif", serif;
+}
+a {
+    text-decoration: none;
+}
+.my-custom-text-color{
+    color: #524646;
+}
+.my-custom-text-light-color{
+    color: #FCF2E5;
+}
+
+.my-custom-dark-background{ 
+    background-color: #524646;
+}
+.my-custom-light-background{ 
+    background-color: #FCF2E5;
+}
+.my-custom-background{
+    background-color: #A8A492;
+}
+.carousel-indicators .active {
+    background-color: #EC5B38;
+}
+.carousel-item {
+    min-height: 300px;
+}
