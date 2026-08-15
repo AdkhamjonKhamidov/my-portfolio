@@ -4,7 +4,7 @@
 h1 {
     font-family: "Libre Baskerville", serif;
 }
-p,h2,h3 {
+p,h2,h3,li {
     font-family: "IBM Plex Serif", serif;
 }
 a {
@@ -16,7 +16,10 @@ a {
 .my-custom-text-light-color{
     color: #FCF2E5;
 }
-
+.my-custom-list {
+    color: #524646;
+    list-style: square;
+}
 .my-custom-dark-background{ 
     background-color: #524646;
 }
@@ -30,5 +33,18 @@ a {
     background-color: #EC5B38;
 }
 .carousel-item {
-    min-height: 300px;
+    min-height: 200px;
+}
+.container-contacts{
+    display: flex;
+    height: 80vh;
+    align-items: center;
+    justify-content: center;
+}
+.full {
+    width: 50%;
+}
+.contacts-padding{
+    height: 10vh;
+    background-color: #524646;
 }
