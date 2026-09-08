@@ -25,16 +25,16 @@
             </button>
             <div class="collapse navbar-collapse" id="navbarCollapse">
                 <ul class="navbar-nav me-auto mb-2 mb-md-0">
-                    <li class="nav-item"> <a class="nav-link" href="#">About</a> </li>
-                    <li class="nav-item"> <a class="nav-link" href="#">Projects</a> </li>
-                    <li class="nav-item"> <a class="nav-link" href="#">Skills</a> </li>
+                    <li class="nav-item"> <a class="nav-link" href="#about">About</a> </li>
+                    <li class="nav-item"> <a class="nav-link" href="#projects">Projects</a> </li>
+                    <li class="nav-item"> <a class="nav-link" href="#myCarousel">Skills</a> </li>
                     <li class="nav-item"> <a class="nav-link" href="./contact.html">Contact</a> </li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <div class="container col-xxl-8 px-4 py-5">
+    <div id="about" class="container col-xxl-8 px-4 py-5">
         <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
             <div class="col-10 col-sm-5 col-lg-5"> <img src="./Assets/adkhamjon-khamidov.png" id="adkhamjon-image"
                     class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes" height="300" loading="lazy">
@@ -49,7 +49,7 @@
         </div>
     </div>
 
-    <div class="album py-5 my-custom-background">
+    <div id="projects" class="album py-5 my-custom-background">
         <div class="container">
             <div class="row py-2">
                 <div class="offset-md-1 col-lg-6">
@@ -57,7 +57,7 @@
                 </div>
             </div>
             <div class="row">
-                <div class="offset-md-1 col-lg-6 col-md-10 mb-4 ">
+                <div class="offset-md-1 col-lg-4 col-md-8 mb-4 ">
                     <a href="https://adkhamjonkhamidov.github.io/my-first-website/">
                         <div class="card shadow-sm"> <svg aria-label="Projects: Thumbnail" class="card-img-top"
                                 height="25" preserveAspectRatio="xMidYMid slice" role="img" width="100%"
@@ -72,7 +72,21 @@
                         </div>
                     </a>
                 </div>
-                <div class="col-lg-4 col-10 mx-sm-auto">
+                <div class="col-lg-4 col-md-8 mb-4 ">
+                    <a href="https://blog-maker-t1cb.onrender.com">
+                        <div class="card shadow-sm"> <svg aria-label="Projects: Thumbnail" class="card-img-top"
+                                height="25" preserveAspectRatio="xMidYMid slice" role="img" width="100%"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <title>My first server</title>
+                                <img src="./Assets/first-server.PNG" alt="first website">
+                            </svg>
+                            <div class="card-body">
+                                <p class="card-text my-custom-text-color" style="text-decoration: none;">This is my first website with backend using NodeJS.</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-lg-3 col-3 mx-sm-auto">
                     <div class="card shadow-sm my-custom-light-background">
                         <a href="https://github.com/AdkhamjonKhamidov"><svg aria-label="Projects: Thumbnail"
                                 class="card-img-top" height="18" preserveAspectRatio="xMidYMid slice" role="img"
@@ -149,9 +163,9 @@
                 </svg> </a>
             <ul class="nav col-md-4 justify-content-end">
                 <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Home</a></li>
-                <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">About</a></li>
-                <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Projects</a></li>
-                <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Skills</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link px-2 text-body-secondary">About</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link px-2 text-body-secondary">Projects</a></li>
+                <li class="nav-item"><a href="#myCarousel" class="nav-link px-2 text-body-secondary">Skills</a></li>
                 <li class="nav-item"><a href="./contact.html" class="nav-link px-2 text-body-secondary">Contact</a></li>
             </ul>
         </footer>
